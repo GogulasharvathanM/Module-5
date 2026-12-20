@@ -171,5 +171,5 @@ Patient ID: P101
 
 Disease: Fever
 
-##Result:
+## Result:
 program has been executed successfully
