@@ -31,6 +31,145 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
 
+class Details:
+
+    def __init__(self, name, age):
+
+        self.name = name
+
+        self.age = age
+
+
+    def getName(self):
+
+        print("Name:", self.name)
+
+
+    def getAge(self):
+
+        print("Age:", self.age)
+
+
+
+class Employee(Details):
+
+    def __init__(self, name, age, employee_id, department):
+
+        super().__init__(name, age)
+
+        self.employee_id = employee_id
+
+        self.department = department
+
+
+    def getEmployeeDetails(self):
+
+        self.getName()
+
+        self.getAge()
+
+        print("Employee ID:", self.employee_id)
+
+        print("Department:", self.department)
+
+
+
+class Patient(Details):
+
+    def __init__(self, name, age, patient_id, disease):
+
+        super().__init__(name, age)
+
+        self.patient_id = patient_id
+
+        self.disease = disease
+
+
+    def getPatientDetails(self):
+
+        self.getName()
+
+        self.getAge()
+
+        print("Patient ID:", self.patient_id)
+
+        print("Disease:", self.disease)
+
+
+
+name = input("Enter employee name: ")
+
+age = int(input("Enter employee age: "))
+
+eid = input("Enter employee ID: ")
+
+dept = input("Enter department: ")
+
+
+e = Employee(name, age, eid, dept)
+
+
+print("\nEmployee Details:")
+
+e.getEmployeeDetails()
+
+
+
+name = input("\nEnter patient name: ")
+
+age = int(input("Enter patient age: "))
+
+pid = input("Enter patient ID: ")
+
+disease = input("Enter disease: ")
+
+
+p = Patient(name, age, pid, disease)
+
+
+print("\nPatient Details:")
+
+p.getPatientDetails()
+## Sample Output
+Enter employee name: Arun
+
+Enter employee age: 25
+
+Enter employee ID: E101
+
+Enter department: HR
+
+
+Employee Details:
+
+Name: Arun
+
+Age: 25
+
+Employee ID: E101
+
+Department: HR
+
+
+Enter patient name: Ravi
+
+Enter patient age: 30
+
+Enter patient ID: P101
+
+Enter disease: Fever
+
+
+Patient Details:
+
+Name: Ravi
+
+Age: 30
+
+Patient ID: P101
+
+Disease: Fever
+
+##Result:
+program has been executed successfully
